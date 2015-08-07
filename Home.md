@@ -1,1 +1,11 @@
-Welcome to the documentos wiki!
+# [Indice](Home)
+
+* [PROYECTO GRIN](InstalacionCodigoFuente#gnulinux)
+ * [Debian y derivados (Ubuntu)](InstalacionCodigoFuente#debian-y-derivados-ubuntu)
+ * [Fedora, CentOS, Red-Hat](InstalacionCodigoFuente#fedora-centos-red-hat)
+* [PROYECTO CRM](InstalacionCodigoFuente#windows)
+ * [Instalación automatizada](InstalacionCodigoFuente#instalación-automatizada)
+ * [Dependencias](InstalacionCodigoFuente#dependencias)
+* [PROYECTO CONTRATO](InstalacionCodigoFuente#uso-en-producción)
+ * [Instalación automatizada](InstalacionCodigoFuente#instalación-automatizada)
+ * [Dependencias](InstalacionCodigoFuente#dependencias)
